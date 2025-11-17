@@ -2,6 +2,8 @@
 
 A full-stack MERN application that provides an intelligent AI assistant for technology-related inquiries, programming help, and tech career guidance with admin dashboard for knowledge base management.
 
+#Live Demo :- https://techmind-frontend.onrender.com
+
 ## 🚀 Features
 
 - **AI-Powered Assistant**: Uses HuggingFace models and similarity search for intelligent tech responses
