@@ -1,0 +1,9 @@
+{
+  "buildCommand": "npm run build",
+  "publishDirectory": "build",
+  "buildSettings": {
+    "env": {
+      "NODE_VERSION": "18"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: techminds-backend
+    env: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGODB_URI
+        fromDatabase:
+          name: techminds-db
+          property: connectionString
